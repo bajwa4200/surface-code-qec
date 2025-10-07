@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+surface_code_qec.egg-info/PKG-INFO
+surface_code_qec.egg-info/SOURCES.txt
+surface_code_qec.egg-info/dependency_links.txt
+surface_code_qec.egg-info/requires.txt
+surface_code_qec.egg-info/top_level.txt
+surfacecode/__init__.py
+surfacecode/core.py
+tests/test_surfacecode.py
